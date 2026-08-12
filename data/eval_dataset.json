@@ -1,0 +1,137 @@
+[
+    {
+        "query": "What are the symptoms of diabetes?",
+        "relevant_sources": [
+            "nih-diabetes-symptoms-causes.pdf"
+        ],
+        "reference_answer": "Increased thirst, frequent urination, fatigue, blurred vision, slow wound healing, weight loss"
+    },
+    {
+        "query": "How is diabetes managed?",
+        "relevant_sources": [
+            "niddk-nih-gov-managing-diabetes.pdf"
+        ],
+        "reference_answer": "Medications, healthy diet, regular physical activity, blood glucose monitoring, insulin therapy, weight management"
+    },
+    {
+        "query": "What medications are used for Parkinsons?",
+        "relevant_sources": [
+            "parkinsons-disease-nih.pdf"
+        ],
+        "reference_answer": "Levodopa, dopamine agonists, MAO-B inhibitors, COMT inhibitors, anticholinergics"
+    },
+    {
+        "query": "What causes Parkinsons disease?",
+        "relevant_sources": [
+            "ninds-nih-gov-parkinsons-disease.pdf"
+        ],
+        "reference_answer": "Loss of dopaminergic neurons in substantia nigra, genetic mutations, environmental factors like pesticide exposure"
+    },
+    {
+        "query": "What are the symptoms of Alzheimers?",
+        "relevant_sources": [
+            "Alzheimers_Disease_Medical_Document.pdf"
+        ],
+        "reference_answer": "Memory loss, cognitive decline, confusion, behavioural changes, difficulty with daily tasks, personality changes"
+    },
+    {
+        "query": "How is hypertension diagnosed?",
+        "relevant_sources": [
+            "hypertension.pdf",
+            "hypertension_adults.pdf"
+        ],
+        "reference_answer": "Blood pressure measured on two separate visits, systolic above 130 or diastolic above 80 mmHg"
+    },
+    {
+        "query": "What are the symptoms of asthma?",
+        "relevant_sources": [
+            "who_asthma.pdf",
+            "who-fact-sheets-asthma.pdf"
+        ],
+        "reference_answer": "Wheezing, shortness of breath, chest tightness, persistent cough especially at night and during exercise"
+    },
+    {
+        "query": "How is asthma treated?",
+        "relevant_sources": [
+            "ginasthma.pdf",
+            "Asthma_Medical_Document.pdf"
+        ],
+        "reference_answer": "Inhalers, bronchodilators, corticosteroids, avoiding triggers, regular monitoring, action plan"
+    },
+    {
+        "query": "What causes malaria?",
+        "relevant_sources": [
+            "who-malaria.pdf"
+        ],
+        "reference_answer": "Malaria is caused by Plasmodium parasites spread through bites of infected female Anopheles mosquitoes"
+    },
+    {
+        "query": "What are early signs of heart attack?",
+        "relevant_sources": [
+            "nhlbi-nih-gov-health-heart-attack.pdf"
+        ],
+        "reference_answer": "Chest pain or discomfort, shortness of breath, sweating, nausea, pain radiating to arm or jaw, dizziness"
+    },
+    {
+        "query": "What are symptoms of stroke?",
+        "relevant_sources": [
+            "stroke-who.pdf",
+            "nih-disorders-stroke.pdf"
+        ],
+        "reference_answer": "Sudden weakness of face arm or leg, numbness, confusion, trouble speaking, vision problems, severe headache"
+    },
+    {
+        "query": "How is tuberculosis treated?",
+        "relevant_sources": [
+            "tb_who.pdf",
+            "who-fact-sheets-tuberculosis.pdf"
+        ],
+        "reference_answer": "Six month course of antibiotics including isoniazid rifampicin pyrazinamide and ethambutol"
+    },
+    {
+        "query": "What diseases cause memory loss?",
+        "relevant_sources": [
+            "dementia_who.pdf"
+        ],
+        "reference_answer": "Alzheimers disease, vascular dementia, Lewy body dementia, frontotemporal dementia"
+    },
+    {
+        "query": "What are symptoms of epilepsy?",
+        "relevant_sources": [
+            "ninds-nih-gov-health-epilepsy.pdf",
+            "who-epilepsy.pdf"
+        ],
+        "reference_answer": "Seizures, temporary confusion, staring spells, uncontrollable jerking movements, loss of consciousness"
+    },
+    {
+        "query": "What causes fever?",
+        "relevant_sources": [
+            "nih-fever.pdf",
+            "cdc-fever-remedies.pdf"
+        ],
+        "reference_answer": "Bacterial or viral infections, heat exhaustion, inflammatory conditions, certain medications"
+    },
+    {
+        "query": "How is flu different from common cold?",
+        "relevant_sources": [
+            "who-fact-sheets-influenza.pdf",
+            "nih-common-cold.pdf"
+        ],
+        "reference_answer": "Flu has sudden onset with high fever body aches extreme fatigue while cold develops gradually with milder symptoms"
+    },
+    {
+        "query": "How is diarrhea treated?",
+        "relevant_sources": [
+            "who-fact-sheets-diarrhoeal-disease.pdf",
+            "cdc-diarrhea-.pdf"
+        ],
+        "reference_answer": "Oral rehydration salts, zinc supplementation, continued feeding, antibiotics only for severe bacterial cases"
+    },
+    {
+        "query": "What causes pneumonia in children?",
+        "relevant_sources": [
+            "who-pneumonia.pdf"
+        ],
+        "reference_answer": "Viruses bacteria or fungi, Streptococcus pneumoniae most common bacterial cause, RSV most common viral cause"
+    }
+]

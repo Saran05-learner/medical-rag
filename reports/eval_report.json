@@ -1,0 +1,564 @@
+{
+  "summary": {
+    "total_queries": 18,
+    "answer_quality": {
+      "avg_f1": 0.2115,
+      "avg_precision": 0.1956,
+      "avg_recall": 0.362,
+      "avg_rouge1": 0.1867,
+      "avg_rougeL": 0.1567
+    },
+    "retrieval_quality": {
+      "avg_precision_at_k": 0.6944,
+      "avg_recall_at_k": 0.6667,
+      "avg_f1_at_k": 0.6574,
+      "avg_mrr": 0.7222,
+      "avg_hit_rate": 0.7778
+    },
+    "performance": {
+      "avg_response_time_sec": 15.746,
+      "min_response_time_sec": 4.533,
+      "max_response_time_sec": 24.783
+    }
+  },
+  "results": [
+    {
+      "query": "What are the symptoms of diabetes?",
+      "reference_answer": "Increased thirst, frequent urination, fatigue, blurred vision, slow wound healing, weight loss",
+      "generated_answer": "Diabetes Tests & Diagnosis increased urination feeling very thirsty Managing Diabetes feeling very hungry, even after you have eaten blurred vision Insulin, fatigue Medicines, & sores that do not heal Other Diabetes Treatments frequent infections, such as urinary tract infections, skin infections , or yeast infections",
+      "relevant_sources": [
+        "nih-diabetes-symptoms-causes.pdf"
+      ],
+      "retrieved_sources": [
+        "nih-diabetes-symptoms-causes.pdf"
+      ],
+      "response_time_sec": 24.589,
+      "token_metrics": {
+        "precision": 0.1842,
+        "recall": 0.5385,
+        "f1": 0.2745
+      },
+      "rouge_metrics": {
+        "rouge1": 0.2545,
+        "rouge2": 0.0377,
+        "rougeL": 0.1818
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "How is diabetes managed?",
+      "reference_answer": "Medications, healthy diet, regular physical activity, blood glucose monitoring, insulin therapy, weight management",
+      "generated_answer": "You may be able to prevent or delay diabetes health problems by leading a Managing healthy lifestyle, taking your medicines, and managing your blood glucose Diabetes level, also called blood sugar level. Work with your health care team to Articial Pancreas create a diabetes care plan that works for you. Continuous Glucose",
+      "relevant_sources": [
+        "niddk-nih-gov-managing-diabetes.pdf"
+      ],
+      "retrieved_sources": [
+        "niddk-nih-gov-managing-diabetes.pdf"
+      ],
+      "response_time_sec": 16.259,
+      "token_metrics": {
+        "precision": 0.0976,
+        "recall": 0.2857,
+        "f1": 0.1455
+      },
+      "rouge_metrics": {
+        "rouge1": 0.1231,
+        "rouge2": 0.0317,
+        "rougeL": 0.0923
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "What medications are used for Parkinsons?",
+      "reference_answer": "Levodopa, dopamine agonists, MAO-B inhibitors, COMT inhibitors, anticholinergics",
+      "generated_answer": "Medications for PD fall into three categories: 1. Drugs that increase the level of dopamine in the brain. The most common drugs for",
+      "relevant_sources": [
+        "parkinsons-disease-nih.pdf"
+      ],
+      "retrieved_sources": [
+        "ninds-nih-gov-parkinsons-disease.pdf",
+        "parkinsons-disease-nih.pdf"
+      ],
+      "response_time_sec": 8.634,
+      "token_metrics": {
+        "precision": 0.0476,
+        "recall": 0.125,
+        "f1": 0.069
+      },
+      "rouge_metrics": {
+        "rouge1": 0.0625,
+        "rouge2": 0.0,
+        "rougeL": 0.0625
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.6667,
+        "hit_rate": 1.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "query": "What causes Parkinsons disease?",
+      "reference_answer": "Loss of dopaminergic neurons in substantia nigra, genetic mutations, environmental factors like pesticide exposure",
+      "generated_answer": "Biological sex. PD affects more men than women. Heredity. People with one or more close relatives who have PD have an increased risk of developing the disease themselves. Environmental exposure. Exposure to certain toxins has caused parkinsonian symptoms in rare circumstances (such as exposure to MPTP, an illicit drug or exposure to the metal manganese in welders). While the exact cause of PD is unknown, some cases are hereditary and can be traced to specific genetic mutations.",
+      "relevant_sources": [
+        "ninds-nih-gov-parkinsons-disease.pdf"
+      ],
+      "retrieved_sources": [
+        "ninds-nih-gov-parkinsons-disease.pdf",
+        "parkinsons-disease-nih.pdf"
+      ],
+      "response_time_sec": 22.741,
+      "token_metrics": {
+        "precision": 0.1077,
+        "recall": 0.4667,
+        "f1": 0.175
+      },
+      "rouge_metrics": {
+        "rouge1": 0.1319,
+        "rouge2": 0.0225,
+        "rougeL": 0.0879
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.6667,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "What are the symptoms of Alzheimers?",
+      "reference_answer": "Memory loss, cognitive decline, confusion, behavioural changes, difficulty with daily tasks, personality changes",
+      "generated_answer": "Early signs and symptoms are: forgetting things or recent events losing or misplacing things getting lost when walking or driving being confused, even in familiar places losing track of time diculties solving problems or making decisions problems following conversations or trouble nding words",
+      "relevant_sources": [
+        "Alzheimers_Disease_Medical_Document.pdf"
+      ],
+      "retrieved_sources": [
+        "dementia_who.pdf"
+      ],
+      "response_time_sec": 12.963,
+      "token_metrics": {
+        "precision": 0.0263,
+        "recall": 0.0769,
+        "f1": 0.0392
+      },
+      "rouge_metrics": {
+        "rouge1": 0.0357,
+        "rouge2": 0.0,
+        "rougeL": 0.0357
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query": "How is hypertension diagnosed?",
+      "reference_answer": "Blood pressure measured on two separate visits, systolic above 130 or diastolic above 80 mmHg",
+      "generated_answer": "When using HBPM to confirm a diagnosis of hypertension, ensure that: - for each blood pressure recording, two consecutive measurements are taken at least one minute apart and with the person seated, and - blood pressure is recorded twice daily, ideally in the morning and evening,",
+      "relevant_sources": [
+        "hypertension.pdf",
+        "hypertension_adults.pdf"
+      ],
+      "retrieved_sources": [
+        "hypertension.pdf",
+        "hypertension_adults.pdf"
+      ],
+      "response_time_sec": 14.961,
+      "token_metrics": {
+        "precision": 0.0952,
+        "recall": 0.2667,
+        "f1": 0.1404
+      },
+      "rouge_metrics": {
+        "rouge1": 0.1356,
+        "rouge2": 0.0351,
+        "rougeL": 0.1017
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "What are the symptoms of asthma?",
+      "reference_answer": "Wheezing, shortness of breath, chest tightness, persistent cough especially at night and during exercise",
+      "generated_answer": "coughing, wheezing, shortness of breath and chest tightness. These symptoms can be mild or severe and can come and go over time. Although asthma can be a serious condition, it can be managed with the right treatment. People with symptoms of asthma should speak to a health professional.",
+      "relevant_sources": [
+        "who_asthma.pdf",
+        "who-fact-sheets-asthma.pdf"
+      ],
+      "retrieved_sources": [
+        "who-fact-sheets-asthma.pdf",
+        "who_asthma.pdf"
+      ],
+      "response_time_sec": 13.911,
+      "token_metrics": {
+        "precision": 0.2105,
+        "recall": 0.5333,
+        "f1": 0.3019
+      },
+      "rouge_metrics": {
+        "rouge1": 0.2581,
+        "rouge2": 0.1333,
+        "rougeL": 0.2258
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "How is asthma treated?",
+      "reference_answer": "Inhalers, bronchodilators, corticosteroids, avoiding triggers, regular monitoring, action plan",
+      "generated_answer": "Inhaled medication can control asthma symptoms and allow people with asthma to lead a normal, active life. Avoiding asthma triggers can also help to reduce asthma symptoms.",
+      "relevant_sources": [
+        "ginasthma.pdf",
+        "Asthma_Medical_Document.pdf"
+      ],
+      "retrieved_sources": [
+        "who-fact-sheets-asthma.pdf",
+        "who_asthma.pdf"
+      ],
+      "response_time_sec": 9.479,
+      "token_metrics": {
+        "precision": 0.1304,
+        "recall": 0.3,
+        "f1": 0.1818
+      },
+      "rouge_metrics": {
+        "rouge1": 0.1667,
+        "rouge2": 0.0,
+        "rougeL": 0.1667
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query": "What causes malaria?",
+      "reference_answer": "Malaria is caused by Plasmodium parasites spread through bites of infected female Anopheles mosquitoes",
+      "generated_answer": "Female mosquitoes. Blood transfusion and contaminated needles may also Anopheles transmit malaria. Symptoms usually start within 10 15 days of getting bitten by an infected mosquito. Severe symptoms include: extreme tiredness and fatigue impaired consciousness multiple convulsions diculty breathing dark or bloody urine jaundice (yellowing of the eyes and skin) abnormal bleeding. People with severe symptoms should get emergency care right away. Getting treatment early for mild malaria can stop the infection from becoming severe.",
+      "relevant_sources": [
+        "who-malaria.pdf"
+      ],
+      "retrieved_sources": [
+        "who-malaria.pdf"
+      ],
+      "response_time_sec": 22.625,
+      "token_metrics": {
+        "precision": 0.1014,
+        "recall": 0.5,
+        "f1": 0.1687
+      },
+      "rouge_metrics": {
+        "rouge1": 0.1573,
+        "rouge2": 0.0,
+        "rougeL": 0.0899
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "What are early signs of heart attack?",
+      "reference_answer": "Chest pain or discomfort, shortness of breath, sweating, nausea, pain radiating to arm or jaw, dizziness",
+      "generated_answer": "chest and upper body pain, shortness of breath, dizziness, sweatiness, and nausea",
+      "relevant_sources": [
+        "nhlbi-nih-gov-health-heart-attack.pdf"
+      ],
+      "retrieved_sources": [
+        "nhlbi-nih-gov-health-heart-attack.pdf"
+      ],
+      "response_time_sec": 12.644,
+      "token_metrics": {
+        "precision": 0.6667,
+        "recall": 0.5333,
+        "f1": 0.5926
+      },
+      "rouge_metrics": {
+        "rouge1": 0.5,
+        "rouge2": 0.1538,
+        "rougeL": 0.4286
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "What are symptoms of stroke?",
+      "reference_answer": "Sudden weakness of face arm or leg, numbness, confusion, trouble speaking, vision problems, severe headache",
+      "generated_answer": "The most common symptom of a stroke is sudden weakness of the face, arm, or leg, most often on one side of the body",
+      "relevant_sources": [
+        "stroke-who.pdf",
+        "nih-disorders-stroke.pdf"
+      ],
+      "retrieved_sources": [
+        "hypertension.pdf",
+        "who-cardiovascular-diseases.pdf"
+      ],
+      "response_time_sec": 12.068,
+      "token_metrics": {
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444
+      },
+      "rouge_metrics": {
+        "rouge1": 0.359,
+        "rouge2": 0.2703,
+        "rougeL": 0.359
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query": "How is tuberculosis treated?",
+      "reference_answer": "Six month course of antibiotics including isoniazid rifampicin pyrazinamide and ethambutol",
+      "generated_answer": "Tuberculosis disease is treated with special antibiotics. Treatment is recommended for both TB infection and disease. The most common antibiotics used are: rifampicin; isoniazid; pyrazinamide; and ethambutol. To be eective, medications need to be taken daily for 4 6 months. It is dangerous to stop the medications early or without medical advice as it can prompt TB bacteria in the body to become resistant to the antibiotics",
+      "relevant_sources": [
+        "tb_who.pdf",
+        "who-fact-sheets-tuberculosis.pdf"
+      ],
+      "retrieved_sources": [
+        "Tuberculosis_Medical_Document.pdf",
+        "who-fact-sheets-tuberculosis.pdf"
+      ],
+      "response_time_sec": 24.783,
+      "token_metrics": {
+        "precision": 0.1132,
+        "recall": 0.5455,
+        "f1": 0.1875
+      },
+      "rouge_metrics": {
+        "rouge1": 0.1795,
+        "rouge2": 0.0526,
+        "rougeL": 0.1282
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.5,
+        "f1_at_k": 0.5,
+        "hit_rate": 1.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "query": "What diseases cause memory loss?",
+      "reference_answer": "Alzheimers disease, vascular dementia, Lewy body dementia, frontotemporal dementia",
+      "generated_answer": "Alzheimer disease is the most common form and may contribute to 60 70% of cases. Other forms include vascular dementia, dementia with Lewy bodies (abnormal deposits of protein inside nerve cells), and a group of diseases that contribute to frontotemporal dementia (degeneration of the frontal lobe of the brain). Dementia may also develop after a stroke or in the context of certain infections such as HIV, as a result of harmful use of alcohol, repetitive",
+      "relevant_sources": [
+        "dementia_who.pdf"
+      ],
+      "retrieved_sources": [
+        "dementia_who.pdf"
+      ],
+      "response_time_sec": 20.528,
+      "token_metrics": {
+        "precision": 0.1,
+        "recall": 0.75,
+        "f1": 0.1765
+      },
+      "rouge_metrics": {
+        "rouge1": 0.2143,
+        "rouge2": 0.0976,
+        "rougeL": 0.1905
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "What are symptoms of epilepsy?",
+      "reference_answer": "Seizures, temporary confusion, staring spells, uncontrollable jerking movements, loss of consciousness",
+      "generated_answer": "Some people may have convulsions (muscles contract repeatedly) and lose consciousness. Others may simply stop what they are doing, have a brief lapse of awareness, and stare into space for a short period. Some people have seizures very infrequently, while other people may experience hundreds of seizures each day.",
+      "relevant_sources": [
+        "ninds-nih-gov-health-epilepsy.pdf",
+        "who-epilepsy.pdf"
+      ],
+      "retrieved_sources": [
+        "ninds-nih-gov-health-epilepsy.pdf"
+      ],
+      "response_time_sec": 14.709,
+      "token_metrics": {
+        "precision": 0.0952,
+        "recall": 0.3333,
+        "f1": 0.1481
+      },
+      "rouge_metrics": {
+        "rouge1": 0.1333,
+        "rouge2": 0.0,
+        "rougeL": 0.0667
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 0.5,
+        "f1_at_k": 0.6667,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "What causes fever?",
+      "reference_answer": "Bacterial or viral infections, heat exhaustion, inflammatory conditions, certain medications",
+      "generated_answer": "Sepsis accounts for up to 74% of fever in hospitalized patients.Malignancy, tissue ischemia, and drug reactions account for most of the remainder of the fevers seen in the hospitalized setting.Rare causes of fever include neurogenic fever and fevers associated with endocrinopathy. Clinical Significance Go to: While we have talked in 'abnormal' temperature, given the many factors influencing the results of temperature measurements in humans, there can never be a single, universally accepted temperature cutoff defining a fever.",
+      "relevant_sources": [
+        "nih-fever.pdf",
+        "cdc-fever-remedies.pdf"
+      ],
+      "retrieved_sources": [
+        "nih-fever.pdf"
+      ],
+      "response_time_sec": 24.752,
+      "token_metrics": {
+        "precision": 0.0167,
+        "recall": 0.0909,
+        "f1": 0.0282
+      },
+      "rouge_metrics": {
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 0.5,
+        "f1_at_k": 0.6667,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "How is flu different from common cold?",
+      "reference_answer": "Flu has sudden onset with high fever body aches extreme fatigue while cold develops gradually with milder symptoms",
+      "generated_answer": "Inuenza (u) is a contagious respiratory illness caused by influenza viruses that infect the nose, throat, and lungs.",
+      "relevant_sources": [
+        "who-fact-sheets-influenza.pdf",
+        "nih-common-cold.pdf"
+      ],
+      "retrieved_sources": [
+        "cdc-flu-treatment-html.pdf"
+      ],
+      "response_time_sec": 9.209,
+      "token_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "rouge_metrics": {
+        "rouge1": 0.0,
+        "rouge2": 0.0,
+        "rougeL": 0.0
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "query": "How is diarrhea treated?",
+      "reference_answer": "Oral rehydration salts, zinc supplementation, continued feeding, antibiotics only for severe bacterial cases",
+      "generated_answer": "oral rehydration solution (ORS), a solution of clean water, sugar and salt. In addition, a 10 14 day supplemental treatment course of dispersible zinc tablets shortens diarrhoea duration and improves outcomes",
+      "relevant_sources": [
+        "who-fact-sheets-diarrhoeal-disease.pdf",
+        "cdc-diarrhea-.pdf"
+      ],
+      "retrieved_sources": [
+        "who-fact-sheets-diarrhoeal-disease.pdf"
+      ],
+      "response_time_sec": 14.043,
+      "token_metrics": {
+        "precision": 0.129,
+        "recall": 0.2857,
+        "f1": 0.1778
+      },
+      "rouge_metrics": {
+        "rouge1": 0.2273,
+        "rouge2": 0.0476,
+        "rougeL": 0.1818
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 0.5,
+        "f1_at_k": 0.6667,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "query": "What causes pneumonia in children?",
+      "reference_answer": "Viruses bacteria or fungi, Streptococcus pneumoniae most common bacterial cause, RSV most common viral cause",
+      "generated_answer": "viruses, bacteria or fungi",
+      "relevant_sources": [
+        "who-pneumonia.pdf"
+      ],
+      "retrieved_sources": [
+        "who-pneumonia.pdf"
+      ],
+      "response_time_sec": 4.533,
+      "token_metrics": {
+        "precision": 1.0,
+        "recall": 0.3846,
+        "f1": 0.5556
+      },
+      "rouge_metrics": {
+        "rouge1": 0.4211,
+        "rouge2": 0.3529,
+        "rougeL": 0.4211
+      },
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      }
+    }
+  ]
+}
